@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>콕콕로그 지원</title>
+<style>
+:root{color-scheme:light dark;--bg:#fff;--fg:#1c1c1e;--sub:#5c5c63;--line:#dcdce1;--soft:#f5f5f7;--link:#0a58c2}
+@media (prefers-color-scheme:dark){:root{--bg:#121214;--fg:#ececf0;--sub:#a5a5ae;--line:#38383d;--soft:#1e1e21;--link:#7db4ff}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.7 "Apple SD Gothic Neo",-apple-system,BlinkMacSystemFont,"Malgun Gothic","Noto Sans KR",sans-serif;word-break:keep-all;overflow-wrap:anywhere}
+.wrap{max-width:720px;margin:0 auto;padding:0 20px}
+nav{border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;flex-wrap:wrap;gap:0 18px;font-size:15px}
+nav a{display:inline-block;padding:12px 0;color:var(--sub);text-decoration:none}
+nav a:hover{color:var(--fg);text-decoration:underline}
+nav a[aria-current]{color:var(--fg);font-weight:700}
+main.wrap{padding-top:32px;padding-bottom:64px}
+h1{font-size:28px;line-height:1.35;margin:0 0 20px}
+h2{font-size:21px;line-height:1.4;margin:44px 0 12px}
+h3{font-size:17px;line-height:1.5;margin:28px 0 6px}
+p{margin:0 0 14px}
+a{color:var(--link)}
+ul,ol{margin:0 0 16px;padding-left:24px}
+li{margin:6px 0}
+li>ol{margin:6px 0 0}
+table{width:100%;border-collapse:collapse;margin:0 0 18px;font-size:16px;line-height:1.6}
+th,td{text-align:left;vertical-align:top;padding:10px 12px;border:1px solid var(--line)}
+th{background:var(--soft);font-weight:600}
+tbody th{width:27%}
+.links{list-style:none;padding:0;margin:28px 0 0;border-top:1px solid var(--line)}
+.links li{margin:0;border-bottom:1px solid var(--line)}
+.links a{display:block;padding:14px 0}
+@media (max-width:480px){body{font-size:16px}h1{font-size:25px}th,td{padding:9px 10px}table{font-size:15px}tbody th{width:30%}}
+</style>
+</head>
+<body>
+<nav aria-label="페이지"><div class="wrap"><a href="./">콕콕로그</a><a href="privacy.html">개인정보 처리방침</a><a href="terms.html">이용약관</a><a href="support.html" aria-current="page">지원</a></div></nav>
+<main class="wrap">
+<h1>콕콕로그 지원</h1>
+<h2>문의</h2>
+<ul>
+<li>운영자: Sanghyuek Han</li>
+<li>메일: <a href="mailto:kokkoklog@gmail.com">kokkoklog@gmail.com</a></li>
+</ul>
+<p>앱 버전과 iOS 버전을 함께 적어 주십시오. 증상이나 약 같은 건강 정보는 적지 마십시오.</p>
+<h2>자주 묻는 것</h2>
+<h3>기록은 어디에 저장됩니까?</h3>
+<p>사용자의 iPhone 안에만 저장됩니다. 운영자는 기록을 받거나 볼 수 없으며, 사라진 기록을 되살릴 수 없습니다. 기록의 백업은 사용자가 직접 해야 합니다.</p>
+<h3>기기를 바꿀 때 기록을 옮기려면 어떻게 합니까?</h3>
+<p>iPhone 백업으로 옮기거나, 더보기의 내보내기에서 JSON 백업 파일을 만들어 새 기기에서 가져옵니다. 이미 있는 기록과 합쳐지며 같은 기록은 건너뜁니다.</p>
+<h3>기록을 지우려면 어떻게 합니까?</h3>
+<p>지운 기록은 "최근 지운 기록"에 30일 동안 남았다가 완전히 지워집니다. 그 전에 바로 완전히 지울 수도 있습니다. 모두 지우려면 더보기의 "기록 전체 삭제"를 씁니다. 앱을 지우면 iPhone 안의 기록도 지워집니다.</p>
+<h3>사용 통계를 끄려면 어떻게 합니까?</h3>
+<p>더보기에서 개인정보 처리방침을 열고 맨 위에 있는 "사용 통계 보내기"를 끕니다. 끄면 그때부터 보내지 않습니다.</p>
+<h2>안내</h2>
+<p>콕콕로그는 의료기기가 아니며 질병 유무를 판단하지 않습니다. 진단과 치료는 의사의 진찰을 받으세요.</p>
+<ul>
+<li>개인정보 처리방침: <a href="privacy.html">https://maverickha.github.io/kokkoklog/privacy.html</a></li>
+<li>이용약관: <a href="terms.html">https://maverickha.github.io/kokkoklog/terms.html</a></li>
+</ul>
+</main>
+</body>
+</html>
